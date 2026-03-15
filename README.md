@@ -1,5 +1,51 @@
 # 💫 About Me:
 Hi, I'm Priyanka Yenni 👋<br>A passionate Computer Science student and Software Engineer focused on building scalable, reliable, and intelligent systems.<br><br>Currently pursuing B.Tech in Computer Science and Business Systems at BVRIT, I have hands-on experience in AI/ML, full-stack development, and DevOps practices. I enjoy transforming ideas into real-world applications using clean architecture, modern development practices, and open-source technologies.<br><br>I have worked on Large Language Models (LLMs), machine learning systems, and web applications, while contributing to agile development teams and mentoring junior developers.
+💡 Areas of Interest
+
+Artificial Intelligence & Machine Learning
+
+Large Language Models (LLMs)
+
+Software Engineering & System Design
+
+Full Stack Development
+
+DevOps & Cloud Engineering
+
+🛠 Tech Stack
+
+Languages: Python, Java, C, C++, C#
+Web: HTML, CSS, JavaScript, React
+AI/ML: TensorFlow, PyTorch, Data Science, LLM Fine-tuning
+Tools: Git, GitHub, Docker, Azure, PyCharm, Visual Studio
+Concepts: Data Structures, Algorithms, OOP, System Architecture, Design Patterns
+
+🚀 Experience Highlights
+
+Tech Lead Intern – Swecha Telangana
+Led a team of DevOps and software interns, fine-tuned LLM models, and built CI/CD pipelines improving deployment efficiency.
+
+Research Intern – RGESIndia
+Researched AI frameworks and software design patterns to improve scalable system architectures.
+
+Industrial Trainee – NSIC Technical Services Centre
+Built Python applications and worked through the full SDLC in an agile development environment.
+
+📌 Projects
+
+AI Chatbot using LLM Fine-Tuning – Built and deployed a domain-specific AI chatbot with improved contextual accuracy.
+
+Portfolio Management Web App – Developed a responsive web application using Flask and JavaScript with REST APIs.
+
+🌱 Currently Exploring
+
+Advanced AI systems
+
+Open-source AI models
+
+Scalable backend architectures
+
+📫 Connect with me on LinkedIn and explore my projects here on GitHub!
 
 
 ## 🌐 Socials:
